@@ -1,4 +1,4 @@
-### AP_histology: 
+**AP_histology**
 A tool for viewing, aligning CCF, and annotating mouse slice histology
 
 For descriptions of functions in the menu bar, select the option on the right. 
