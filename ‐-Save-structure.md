@@ -1,1 +1,1 @@
-test
+Processing done with `AP_histology` are saved in the file `AP_histology_processing.mat` within the image folder.
