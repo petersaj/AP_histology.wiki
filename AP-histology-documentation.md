@@ -1,4 +1,3 @@
-## Contents:
 ### Menu descriptions:
 * Images
      * [Load images](https://github.com/petersaj/AP_histology/wiki/Menu:-Images#load-images)
