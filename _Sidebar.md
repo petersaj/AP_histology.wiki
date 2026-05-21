@@ -15,6 +15,9 @@
 * View
      * [Aligned atlas](https://github.com/petersaj/AP_histology/wiki/Menu:-View#aligned-atlas)
      * [Annotations](https://github.com/petersaj/AP_histology/wiki/Menu:-View#annotations)
+* Export
+     * [Vector images](https://github.com/petersaj/AP_histology/wiki/Menu:-Export#vector-images)
+     * [IBL probe coordinates](https://github.com/petersaj/AP_histology/wiki/Menu:-Export#IBL-probe-coordinates)
 
 ### [Saved file information](https://github.com/petersaj/AP_histology/wiki/Saved-file)
 ### [Major change log](https://github.com/petersaj/AP_histology/wiki/Major-change-log)
