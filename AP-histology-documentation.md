@@ -17,4 +17,4 @@
      * [Annotations](https://github.com/petersaj/AP_histology/wiki/Menu:-View#annotations)
 
 ### [Saved file information](https://github.com/petersaj/AP_histology/wiki/Saved-file)
-### [Major change log](https://github.com/petersaj/neuropixels_trajectory_explorer/wiki/Major-change-log)
+### [Major change log](https://github.com/petersaj/AP_histology/wiki/Major-change-log)
