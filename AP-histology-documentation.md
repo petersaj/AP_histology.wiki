@@ -1,4 +1,4 @@
-### Menu descriptions:
+### Menu items:
 * Images
      * [Load images](https://github.com/petersaj/AP_histology/wiki/Menu:-Images#load-images)
      * [Set channel properties](https://github.com/petersaj/AP_histology/wiki/Menu:-Images#set-channel-properties)
