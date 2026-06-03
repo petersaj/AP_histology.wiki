@@ -1,3 +1,4 @@
+### [Installation](https://github.com/petersaj/AP_histology/wiki/Installation)
 ### Menu items:
 * Images
      * [Load images](https://github.com/petersaj/AP_histology/wiki/Menu:-Images#load-images)
