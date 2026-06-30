@@ -21,7 +21,11 @@ The annotation is now saved:
 
 <img width="30%" alt="image" src="https://github.com/user-attachments/assets/e52b78c0-8834-46db-94cf-5cb17913c1d9" />
 
+
+
 "Delete on slice" button: delete annotated points on current slice
+
+
 "Delete annotation entirely": remove all annotated points and label
 
 
