@@ -19,6 +19,6 @@
 * Export
      * [Vector images](https://github.com/petersaj/AP_histology/wiki/Menu:-Export#vector-images)
      * [IBL probe coordinates](https://github.com/petersaj/AP_histology/wiki/Menu:-Export#IBL-probe-coordinates)
-### [Analysis functions]
+### [Analysis functions](https://github.com/petersaj/AP_histology/wiki/analysis-functions)
 ### [Saved file information](https://github.com/petersaj/AP_histology/wiki/Saved-file)
 ### [Major change log](https://github.com/petersaj/AP_histology/wiki/Major-change-log)
