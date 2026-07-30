@@ -8,6 +8,8 @@ This brings up a new interface displaying a slice in the CCF atlas:
 
 **Steps to choose CCF slices:**
 
+* Scroll wheel = move the CCF slice in/out of plane (**shift+scroll = scroll faster**)
+
 **1. Set atlas tilt (i.e. slice plane) with the top row "tilt" buttons** 
 
 This sets the plane at which the brain was sliced. This assumes the whole brain was sliced on the same axis.
