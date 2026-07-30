@@ -1,6 +1,8 @@
 Currently in progress: functions to analyze processed histology data
 
-### ap_histology.histology_volume = histology_volume(histology_path)
+### Volumetric plots
+
+`ap_histology.histology_volume = histology_volume(histology_path)`
 
 Return 3D volume of histology aligned to the CCF atlas
 
