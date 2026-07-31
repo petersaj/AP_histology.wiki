@@ -9,4 +9,7 @@ The main interface has 4 scroll bars at the bottom:
 
 See sidebar on the right for documentation contents -->
 
-<img width="25%" alt="image" src="https://github.com/user-attachments/assets/34f28d14-23bf-4cb6-a347-7b59c132c72b" />
+<img width="25%" alt="image" src="https://github.com/user-attachments/assets/34f28d14-23bf-4cb6-a347-7b59c132c72b" /></br></br>
+
+
+Originally inspired by [SHARP-Track](https://www.biorxiv.org/content/10.1101/447995v1) by Philip Shamash 
