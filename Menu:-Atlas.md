@@ -42,7 +42,7 @@ After interpolating, you can always manually set a new slice to fine-tune if nec
 
 You can also get a ballpark check of slice accuracy with the **Quick Align** button,  which performs and displays a quick alignment between the currently selected atlas/histology slice: 
 
-<img width="50%"  alt="image" src="https://github.com/user-attachments/assets/6292ab82-4971-421c-a0fd-e8eb75c9f811" />
+<img width="50%"  alt="image" src="https://github.com/user-attachments/assets/6292ab82-4971-421c-a0fd-e8eb75c9f811" /><br/><br/>
 
 
 ### **3. Save slices (and auto-align atlas to histology)** 
@@ -63,7 +63,7 @@ Automatic alignment is done by estimating an affine transformation from the atla
 
 **To improve fit:** This alignment relies on finding a threshold to detect the slice from the background, which is done using the currently set color limits. If the slice and background are too similar (e.g. a brightfield channel is included), try adjusting the brightness until the slice is more clearly distinct from the background:
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/53a5742a-b981-4975-9db8-9b61aac01e62" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/53a5742a-b981-4975-9db8-9b61aac01e62" /><br/><br/>
 
 
 ### Manual
@@ -72,9 +72,9 @@ Manual alignment is done by selecting corresponding points on the histology and 
 
 This can be done on any subset of slices. To manually align: select this menu item, then click corresponding points on each slice to adjust the fit: 
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/f91ca80a-46b1-43d6-9b6c-564c04c47161" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/f91ca80a-46b1-43d6-9b6c-564c04c47161" /><br/><br/>
 
-A minimum of 4 matched points are required. You can select multiple points on a slice at a time, as long as those are clicked in order on the other slice (e.g. you can click 3 points on the histology slice, and then the 3 corresponding points on the atlas slice). 
+A minimum of 3 matched points are required. You can select multiple points on a slice at a time, as long as those are clicked in order on the other slice (e.g. you can click 3 points on the histology slice, and then the 3 corresponding points on the atlas slice). 
 
 
 
