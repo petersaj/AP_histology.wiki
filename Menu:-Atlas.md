@@ -8,66 +8,49 @@ This brings up a new interface displaying a slice in the CCF atlas:
 
 **Steps to choose CCF slices:**
 
-* Scroll wheel = move the CCF slice in/out of plane (**shift+scroll = scroll faster**)
+### **1. Set atlas tilt (i.e. slice plane) with the top row "tilt" buttons** 
 
-**1. Set atlas tilt (i.e. slice plane) with the top row "tilt" buttons** 
+Tilting the axis chooses the orientation at which the brain was sliced. This is set once at the beginning, and **changing the tilt after setting slices clears all currently set slices**.  
 
-This sets the plane at which the brain was sliced. This assumes the whole brain was sliced on the same axis.
+**Suggested process for choosing tilt:** 
+* First set left/right tilt, then up/down tilt
+* For left/right, find a slice with clear asymmetry (e.g. posterior hippocampus) 
+* For up/down, find slice with clear dorsal/ventral landmarks (e.g. anterior hippocampus and ventral fiber tracts)
+* After setting up/down tilt, re-check/fine-tune left/right tilt
 
-It's usually easiest to set this on the slice with the largest asymmetry, e.g. if the left and right hippocampus are noticeably different sizes on a slice.
+Controls for changing slices: the scroll wheel (+shift = faster) moves the atlas slices (in-out of plane), and the histology slice buttons change the histology slice:  
 
-Use the lower-left buttons "Previous/next histology slice" to navigate to the most asymmetrical histology slice: 
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/0d7255b9-f198-46a7-8049-2ee3fb9a0c0a" /><br/><br/>
 
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/3adef6d6-6db8-455b-b3cc-a1399a3c4ac8" />
+Change the tilt of the atlas left/right and up/down to match the slicing orientation  
 
-Use the **scroll wheel** to move the atlas slice in/out of the plane until it's similar to the histology slice: 
-
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/d6d48873-8e57-4dea-a135-5efbed7e2edc" />
-
-Press the **tilt buttons** above the atlas slice, combined with the **scroll wheel**, until landmarks on the atlas slice match the histology slice: 
-
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/51a07ae4-087f-4ba2-8831-3ccdda6819e3" />
-
-Once you're happy with the tilt, **do not change it**, unless you want to re-set all of the slices later.
-
-**2. Select atlas slice for each histology slice** 
-
-Navigate to the first histology slice: 
-
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/76e16797-79c2-4790-9d58-8fb9a93cc6f7" />
-
-Use the **scroll wheel** to find the closest matching atlas slice for that histology slice: 
-
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/70e2809d-3523-4352-82ab-2d311f37be0f" />
-
-When you're happy with the match, press "Set slice". Note that this sets the title to green and labels the slice as SET: 
-
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/f3c5daeb-e2ad-4611-85e1-db5f577a058f" />
-
-Repeat the process for other slices. 
-
-**Recommended quick process:** the **Interpolate slices** button interpolates the distances between all SET slices, and applies to all NOT SET slices. You can therefore SET the **first** and **last** slices, then press **Interpolate slices**, and all slices are now SET: 
-
-<img width="1007" height="300" alt="image" src="https://github.com/user-attachments/assets/0fcf4d05-43b9-4760-978b-8bd9ac4d41df" />
-
-After interpolating, navigate through all slices, and adjust the slice and press SET to fine-tune if necessary. 
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/f329a783-d28c-4331-ac0d-245bb30a8e4c" /><br/><br/>
 
 
-**3. Save slices (and auto-align atlas to histology)** 
+### **2. Select atlas slice for histology slices**
 
-Once all slices are set, close the atlas slice chooser (press X in the top-right corner), and confirm saving slices: 
+For at least 2 histology slices with clear and unique landmarks, set the atlas slices 
 
-<img width="20%" alt="image" src="https://github.com/user-attachments/assets/986617aa-4aa6-4b8d-8ea8-fc06ae5a31fe" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/2a1c40b4-edd1-4487-830a-3bb625e038c3" /><br/><br/>
+
+Once at least 2 slices are set, the rest can be set automatically with the **"Interpolate"** button. This assumes equal slice spacing between set slices. If you have non-continuous slices, you can set the start/end of each slice section, then interpolate within sections.
+
+ 
+<img width="50%" alt="image" alt="image" src="https://github.com/user-attachments/assets/86c23c5c-3409-4502-8e1f-d8cfcfa86e5c" /><br/><br/>
+
+After interpolating, you can always manually set a new slice to fine-tune if necessary. You can also clear single or all slices with the **Clear** and **Clear all** buttons.
+
+You can also get a ballpark check of slice accuracy with the **Quick Align** button,  which performs and displays a quick alignment between the currently selected atlas/histology slice: 
+
+<img width="50%"  alt="image" src="https://github.com/user-attachments/assets/6292ab82-4971-421c-a0fd-e8eb75c9f811" />
 
 
-To run first-pass auto-alignment between the atlas and histology, choose "Yes" in the next dialog box: 
+### **3. Save slices (and auto-align atlas to histology)** 
 
-<img width="20%" alt="image" src="https://github.com/user-attachments/assets/c37cdea8-b319-458e-9a65-bd6af52ed85e" />
+Once all slices are set, press the **Save** button. If not all slices are set, this will not allow saving. This will save all atlas slice positions, and also run a first-pass of auto-alignment from atlas slices to histology slices: 
 
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/b48d1716-9a46-46b2-8884-fe0944abb231" /><br/><br/>
 
-After auto-aligning, an overlay of histology and atlas will be displayed to give an idea of success: 
-
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/9008dd75-8385-4cdf-9e03-c21173ddf337" />
 
 
 ## Align atlas slices to histology
