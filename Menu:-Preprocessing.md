@@ -26,6 +26,8 @@ For example, on coronal slices, draw the line down the midline:
 
 Flip the slice image left/right or up/down. 
 
+**Orientation note**: GUI follows the Neurological convention = left side is left hemisphere (imaging the mouse is facing away from you)
+
 <img width="50%" alt="image" src="https://github.com/user-attachments/assets/ca36c657-844a-4ca7-aa00-83885c571ddf" />
 
 
